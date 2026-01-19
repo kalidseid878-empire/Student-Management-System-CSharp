@@ -1,0 +1,46 @@
+Student Management System – How to Run
+
+Requirements:
+1. Windows OS
+2. Visual Studio 2015
+3. SQL Server 
+4. .NET Framework 
+
+Steps to Run the Project:
+
+1. Extract the project folder (if zipped).
+2. Open Visual Studio.
+3. Click File → Open → Project/Solution.
+4. Select the file:
+   StudentManagementSystem.sln
+
+Database Setup:
+5. Open SQL Server Management Studio (SSMS).
+6. Choose ONE of the following methods:
+
+   Option A: Restore Database
+   - Right-click Databases → Restore Database
+   - Select Device → Browse
+   - Choose: Database/event.bak
+   - Click OK
+
+   Option B: Run SQL Script
+   - Open script.sql from the Database folder
+   - Execute the script to create the database and tables
+
+7. Confirm the database name matches the one used in the project.
+
+Connection String:
+8. Open App.config in Visual Studio.
+9. Update the connection string if necessary:
+   - Data Source=.;
+   - Initial Catalog=DatabaseName;
+   - Integrated Security=True;
+
+Run the Application:
+10. Build the solution (Ctrl + Shift + B).
+11. Run the project (F5 or Start button).
+
+Notes:
+- If login is required,or(admin/admin) use the credentials provided in the database.
+- If errors occur, check SQL Server service is running.
